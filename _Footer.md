@@ -1,1 +1,1 @@
-Hello, my name is Fran, and anyone can edit this footer. Maybe you'd like to take care of this?
+Hello, my name is Fran, and anyone can edit this pages. Maybe you'd like to take care of this?
