@@ -1,1 +1,0 @@
-Hello, my name is Fran, and anyone can edit these pages. Maybe you'd like to take care of this?
